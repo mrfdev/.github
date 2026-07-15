@@ -8,24 +8,23 @@ Welcome to **mrfdev** — a collection of Minecraft server tools, configurations
 - **Developers:** Explore [PaperScript](https://github.com/mrfdev/paperscript) for server automation or maintained plugins such as [ShopChest](https://github.com/mrfdev/ShopChest) and [1MB-MapHide](https://github.com/mrfdev/1MB-MapHide).
 - **Contributors:** Choose a project below or browse [all repositories](https://github.com/orgs/mrfdev/repositories), read its README, and open a focused issue or pull request in that repository.
 
-## Projects & Resources
+## Current Focus
+
+- [**1MB-Plugins-Docs**](https://github.com/mrfdev/1MB-Plugins-Docs) — Centralizing and publishing player-friendly documentation for 1MoreBlock features and plugins.
+- [**1MB-CMI-BookExport**](https://github.com/mrfdev/1MB-CMI-BookExport) — Building a review-first Paper 26.2 workflow for exporting Minecraft books to CMI CustomText and UTF-8 files.
+- [**PaperScript**](https://github.com/mrfdev/paperscript) — Maintaining a dependency-free updater for Paper servers.
+
+## More Projects & Resources
+
+The pinned cards below already feature **1MB**, **CMI**, **OMG**, and **MRF**, so this section highlights complementary work.
 
 > **Status:** **Active** — current mrfdev work · **Maintained fork** — customized upstream project · **Prototype** — experimental or test work · **Reference** — older material kept for reuse.
-
-### 1MoreBlock Projects
-
-| Repository | What It Does | Status |
-|------------|--------------|--------|
-| [**1MB**](https://github.com/mrfdev/1MB) | Scripts and configurations for the 1MoreBlock.com Minecraft survival server | **Active** |
-| [**CMI**](https://github.com/mrfdev/CMI) | Configuration files and add-ons for the CMI plugin | **Active** |
-| [**1MB-Plugins-Docs**](https://github.com/mrfdev/1MB-Plugins-Docs) | Central documentation aggregator and public Starlight site | **Active** |
-| [**SoulRoles**](https://github.com/mrfdev/SoulRoles) | Paper 26.2 role-based hearts game mode | **Prototype** |
 
 ### Plugins & Server Tools
 
 | Repository | What It Does | Status |
 |------------|--------------|--------|
-| [**PaperScript**](https://github.com/mrfdev/paperscript) | Dependency-free updater for Paper servers | **Active** |
+| [**SoulRoles**](https://github.com/mrfdev/SoulRoles) | Paper 26.2 role-based hearts game mode | **Prototype** |
 | [**1MB-MapHide**](https://github.com/mrfdev/1MB-MapHide) | BlueMap add-on that lets players control their map-marker visibility | **Maintained fork** |
 | [**XRayHunter**](https://github.com/mrfdev/XRayHunter) | CoreProtect add-on for investigating suspicious mining patterns | **Maintained fork** |
 | [**ShopChest**](https://github.com/mrfdev/ShopChest) | Chest-shop plugin maintained for current 1MoreBlock Paper targets | **Maintained fork** |
@@ -34,13 +33,12 @@ Welcome to **mrfdev** — a collection of Minecraft server tools, configurations
 | [**PluginVersions**](https://github.com/mrfdev/PluginVersions) | Utility for listing installed plugins and versions | **Maintained fork** |
 | [**RedstoneDisabler**](https://github.com/mrfdev/RedstoneDisabler) | Plugin for disabling redstone server-wide during performance testing | **Maintained fork** |
 
-### Documentation & Web Resources
+### Server Resources & Reference
 
 | Repository | What It Does | Status |
 |------------|--------------|--------|
+| [**1MBEconomy**](https://github.com/mrfdev/1MBEconomy) | Balancing workspace for CMI worth values and ShopGUI+ buy prices | **Active** |
 | [**Jobs**](https://github.com/mrfdev/Jobs) | FAQs, resources, and help for the Jobs-Reborn plugin | **Reference** |
-| [**OMG**](https://github.com/mrfdev/OMG) | Customizations and CSS snippets for omgboards.com | **Reference** |
-| [**MRF**](https://github.com/mrfdev/MRF) | Tools and web resources for mrfloris.com | **Reference** |
 
 > Browse the full collection on the [Repositories tab](https://github.com/orgs/mrfdev/repositories).
 
