@@ -2,6 +2,12 @@ Welcome to **mrfdev** — a collection of Minecraft server tools, configurations
 
 [![Visit my personal account](https://img.shields.io/badge/mrfloris‐on%20GitHub-0366d6?style=flat&logo=github)](https://github.com/mrfloris)
 
+## Start Here
+
+- **Server owners and administrators:** Start with [1MB](https://github.com/mrfdev/1MB) for server resources and [CMI](https://github.com/mrfdev/CMI) for CMI configurations and add-ons.
+- **Developers:** Explore [PaperScript](https://github.com/mrfdev/paperscript) for server automation or maintained plugins such as [ShopChest](https://github.com/mrfdev/ShopChest) and [1MB-MapHide](https://github.com/mrfdev/1MB-MapHide).
+- **Contributors:** Choose a project below or browse [all repositories](https://github.com/orgs/mrfdev/repositories), read its README, and open a focused issue or pull request in that repository.
+
 ## Projects & Resources
 
 > **Status:** **Active** — current mrfdev work · **Maintained fork** — customized upstream project · **Prototype** — experimental or test work · **Reference** — older material kept for reuse.
@@ -47,6 +53,11 @@ If you're using any of these tools or configurations, keep in mind:
 - For CMI-related work, [open an issue in the CMI repository](https://github.com/mrfdev/CMI/issues).
 - For other projects, use the Issues tab in the relevant repository.
 - For plugin forks, read the upstream documentation first, then review the fork's README and changes.
+
+## Community
+
+- **Minecraft community:** [1MoreBlock server information](https://omgboards.com/forums/minecraft/), [player documentation](https://docs.1moreblock.com/), and [Discord](https://discord.gg/floris)
+- **Around the web:** [OMG boards](https://omgboards.com/) and [@mrfloris on GitHub](https://github.com/mrfloris)
 
 ## About Me
 
