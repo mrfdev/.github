@@ -16,7 +16,7 @@ Minecraft server tools, configurations, documentation, client mods, community au
 - [**1MB-Plugins-Docs**](https://github.com/mrfdev/1MB-Plugins-Docs) — Centralizing and publishing player-friendly documentation for 1MoreBlock features and plugins.
 - [**LookupBot (CMIBot)**](https://github.com/mrfdev/CMIBot) — Building a channel-aware Discord support bot for searching CMI and related Zrips plugin documentation.
 - [**1MB Locator HUD**](https://github.com/mrfdev/1MB-Locator-HUD) — Developing a configurable, client-only Fabric 26.2 HUD for coordinates, direction, biome, and crosshair targets.
-- [**1MB-CMI-BookExport**](https://github.com/mrfdev/1MB-CMI-BookExport) — Building a review-first Paper 26.2 workflow for exporting Minecraft books to CMI CustomText and UTF-8 files.
+- [**1MB-CMI-BookExport**](https://github.com/mrfdev/1MB-CMI-BookExport) — Building a review-first Paper 26.3 workflow for exporting Minecraft books to CMI CustomText and UTF-8 files.
 - [**PaperScript**](https://github.com/mrfdev/paperscript) — Maintaining a dependency-free updater for Paper servers.
 
 ## More Projects & Resources
@@ -29,13 +29,12 @@ The pinned cards below already feature **1MB**, **CMI**, **OMG**, and **MRF**, s
 
 | Repository | What It Does | Status |
 |------------|--------------|--------|
-| [**SoulRoles**](https://github.com/mrfdev/SoulRoles) | Paper 26.2 role-based hearts game mode | **Prototype** |
+| [**Lootbox**](https://github.com/mrfdev/1MB-LootChest) | Repeatable loot containers with randomized rewards and respawn timers | **Active** |
 | [**1MB-MapHide**](https://github.com/mrfdev/1MB-MapHide) | BlueMap add-on that lets players control their map-marker visibility | **Maintained fork** |
 | [**XRayHunter**](https://github.com/mrfdev/XRayHunter) | CoreProtect add-on for investigating suspicious mining patterns | **Maintained fork** |
 | [**ShopChest**](https://github.com/mrfdev/ShopChest) | Chest-shop plugin maintained for current 1MoreBlock Paper targets | **Maintained fork** |
 | [**advanced-achievements**](https://github.com/mrfdev/advanced-achievements) | Plugin adding unique and challenging achievements | **Maintained fork** |
 | [**AntiXrayHeuristics**](https://github.com/mrfdev/AntiXrayHeuristics) | Detection and management tools for suspicious mining behavior | **Maintained fork** |
-| [**PluginVersions**](https://github.com/mrfdev/PluginVersions) | Utility for listing installed plugins and versions | **Maintained fork** |
 | [**RedstoneDisabler**](https://github.com/mrfdev/RedstoneDisabler) | Plugin for disabling redstone server-wide during performance testing | **Maintained fork** |
 
 ### Server Resources & Community Tools
@@ -74,3 +73,5 @@ Most repositories here are **free to use** under their stated license.
 Please credit where appropriate. Contributions, Issues, and PRs are welcome.
 
 Thanks for visiting, and happy coding (and crafting)!
+
+_Last updated: December 5, 2026._
