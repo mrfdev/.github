@@ -9,7 +9,7 @@ Minecraft server tools, configurations, documentation, client mods, community au
 - **Players and community members:** Read the [1MoreBlock player documentation](https://docs.1moreblock.com/) or try [1MB Locator HUD](https://github.com/mrfdev/1MB-Locator-HUD), a client-only Fabric HUD currently in public beta.
 - **Server owners and administrators:** Start with [1MB](https://github.com/mrfdev/1MB) for server resources, [CMI](https://github.com/mrfdev/CMI) for CMI configurations and add-ons, or [PaperScript](https://github.com/mrfdev/paperscript) for Paper server updates.
 - **Developers:** Explore maintained plugins such as [ShopChest](https://github.com/mrfdev/ShopChest), [1MB-MapHide](https://github.com/mrfdev/1MB-MapHide), and [XRayHunter](https://github.com/mrfdev/XRayHunter).
-- **Contributors:** Choose a project below or browse [all repositories](https://github.com/orgs/mrfdev/repositories), read its README, and open a focused issue or pull request in that repository.
+- **Contributors:** Browse [all repositories](https://github.com/orgs/mrfdev/repositories) and read the project's README. Use [Issues for ordinary bugs](https://github.com/mrfdev/.github/blob/main/SUPPORT.md) and [report security or privacy concerns privately](https://github.com/mrfdev/.github/security/advisories/new).
 
 ## Current Focus
 
@@ -49,12 +49,16 @@ The pinned cards below already feature **1MB**, **CMI**, **OMG**, and **MRF**, s
 
 ## Need Help?
 
-If you're using any of these tools or configurations, keep in mind:
+### Security or privacy concerns
+
+[Send a private report](https://github.com/mrfdev/.github/security/advisories/new) for vulnerabilities, exposed credentials, or private player data. Include the project and file path. Leave sensitive details out of public issues, pull requests, and Discord. See [responsible disclosure](https://github.com/mrfdev/.github/blob/main/SECURITY.md).
+
+### Ordinary support
+
+Use the project's Issues tab for bugs, suggestions, and documentation fixes. For questions about the CMI configurations and add-ons shared here, use [CMI Issues](https://github.com/mrfdev/CMI/issues). If the project is archived or you're unsure where to post, see [Support](https://github.com/mrfdev/.github/blob/main/SUPPORT.md).
 
 - **Back up** your existing setup before making changes.
 - Copy only what you need, and **test it on a staging server** before deploying to production.
-- For CMI-related work, [open an issue in the CMI repository](https://github.com/mrfdev/CMI/issues).
-- For other projects, use the Issues tab in the relevant repository.
 - For plugin forks, read the upstream documentation first, then review the fork's README and changes.
 
 ## Community
@@ -74,4 +78,4 @@ Please credit where appropriate. Contributions, Issues, and PRs are welcome.
 
 Thanks for visiting, and happy coding (and crafting)!
 
-_Last updated: December 5, 2026._
+_Last updated: December 27, 2026._
