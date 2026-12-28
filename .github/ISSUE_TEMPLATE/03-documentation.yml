@@ -1,0 +1,27 @@
+name: Documentation correction
+description: Flag a broken link, unclear instructions or missing information.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Security or privacy concern?** [Send a private report](https://github.com/mrfdev/.github/security/advisories/new).
+        Leave out credentials, personal information, player identifiers and raw logs.
+  - type: input
+    id: location
+    attributes:
+      label: Which page or section?
+      description: Share a public link, file path or heading. For a missing guide, name the project and topic.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What needs fixing?
+      description: Tell us what is unclear, missing or out of date. Include the relevant version if you know it.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+      description: If you have better wording or a working link, share it here.

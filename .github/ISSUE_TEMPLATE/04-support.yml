@@ -1,0 +1,22 @@
+name: Support question
+description: Ask how to set up or use an mrfdev project.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Security or privacy concern?** [Send a private report](https://github.com/mrfdev/.github/security/advisories/new).
+        Leave out credentials, personal information, player identifiers and raw logs.
+
+        For help playing on 1MoreBlock, see the [player guides](https://docs.1moreblock.com/).
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you need help with?
+      description: Name the project and describe what you want to do and where you got stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: What have you tried?
+      description: Mention any instructions you followed, relevant versions and what happened.

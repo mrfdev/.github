@@ -1,0 +1,32 @@
+name: Bug report
+description: Tell us what went wrong and how we can reproduce it.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Security or privacy concern?** [Send a private report](https://github.com/mrfdev/.github/security/advisories/new).
+        Leave out credentials, personal information, player identifiers and raw logs.
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Name the project or feature and explain what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: List the steps you took. If it only happens sometimes, describe when you noticed it.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions and environment
+      description: Include the project version or build if known. Add your operating system, Minecraft, Paper or Fabric version when relevant.
+  - type: textarea
+    id: example
+    attributes:
+      label: Short example or error message
+      description: Share only the relevant lines. Replace sensitive values with fictional ones.

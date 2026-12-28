@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest a new feature or an improvement to an existing one.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Security or privacy concern?** [Send a private report](https://github.com/mrfdev/.github/security/advisories/new).
+        Leave out credentials, personal information, player identifiers and raw logs.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Name the project or feature and describe where you run into trouble today.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would make this easier?
+      description: Describe the result you want. A short example is welcome.
+    validations:
+      required: true

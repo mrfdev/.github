@@ -1,81 +1,50 @@
 # mrfdev
 
-Minecraft server tools, configurations, documentation, client mods, community automation, and maintained plugin forks. Most projects are built for [1MoreBlock.com](https://www.1moreblock.com/) and related Minecraft communities, then shared here for others to use, learn from, and improve.
+I’m [@mrfloris](https://github.com/mrfloris). I build Minecraft tools for [1MoreBlock.com](https://omgboards.com/forums/minecraft/) and share our plugins, client mods, configurations and guides here.
 
-[![Visit my personal account](https://img.shields.io/badge/mrfloris-on%20GitHub-0366d6?style=flat&logo=github)](https://github.com/mrfloris)
+## Start here
 
-## Start Here
+| I want to… | Where to go |
+| --- | --- |
+| Join 1MoreBlock | [Getting started](https://docs.1moreblock.com/player-guides/getting-started/) · [Community Discord](https://discord.gg/floris) |
+| Look up a command | [Common player commands](https://docs.1moreblock.com/player-guides/commands/) · [All player guides](https://docs.1moreblock.com/) |
+| See coordinates and direction in game | [Locator HUD downloads](https://github.com/mrfdev/1MB-Locator-HUD/releases) · [Supported Minecraft versions](https://github.com/mrfdev/1MB-Locator-HUD#release-status) |
+| Set up a server | [1MB resources](https://github.com/mrfdev/1MB) · [CMI configurations and add-ons](https://github.com/mrfdev/CMI) |
+| Update Paper | [PaperScript setup](https://github.com/mrfdev/paperscript#setup) |
+| Report a bug or ask a question | [Find the right issue tracker](https://github.com/mrfdev/.github/blob/main/SUPPORT.md) |
+| Fix a guide or contribute code | [How to contribute](https://github.com/mrfdev/.github/blob/main/CONTRIBUTING.md) · [Browse all repositories](https://github.com/orgs/mrfdev/repositories) |
 
-- **Players and community members:** Read the [1MoreBlock player documentation](https://docs.1moreblock.com/) or try [1MB Locator HUD](https://github.com/mrfdev/1MB-Locator-HUD), a client-only Fabric HUD currently in public beta.
-- **Server owners and administrators:** Start with [1MB](https://github.com/mrfdev/1MB) for server resources, [CMI](https://github.com/mrfdev/CMI) for CMI configurations and add-ons, or [PaperScript](https://github.com/mrfdev/paperscript) for Paper server updates.
-- **Developers:** Explore maintained plugins such as [ShopChest](https://github.com/mrfdev/ShopChest), [1MB-MapHide](https://github.com/mrfdev/1MB-MapHide), and [XRayHunter](https://github.com/mrfdev/XRayHunter).
-- **Contributors:** Browse [all repositories](https://github.com/orgs/mrfdev/repositories) and read the project's README. Use [Issues for ordinary bugs](https://github.com/mrfdev/.github/blob/main/SUPPORT.md) and [report security or privacy concerns privately](https://github.com/mrfdev/.github/security/advisories/new).
+**Found a vulnerability, exposed credential or private player data?** [Send a private report](https://github.com/mrfdev/.github/security/advisories/new). Keep sensitive details out of issues and Discord. See the [security policy](https://github.com/mrfdev/.github/blob/main/SECURITY.md).
 
-## Current Focus
+## What I’m working on
 
-- [**1MB-Plugins-Docs**](https://github.com/mrfdev/1MB-Plugins-Docs) — Centralizing and publishing player-friendly documentation for 1MoreBlock features and plugins.
-- [**LookupBot (CMIBot)**](https://github.com/mrfdev/CMIBot) — Building a channel-aware Discord support bot for searching CMI and related Zrips plugin documentation.
-- [**1MB Locator HUD**](https://github.com/mrfdev/1MB-Locator-HUD) — Developing a configurable, client-only Fabric 26.2 HUD for coordinates, direction, biome, and crosshair targets.
-- [**1MB-CMI-BookExport**](https://github.com/mrfdev/1MB-CMI-BookExport) — Building a review-first Paper 26.3 workflow for exporting Minecraft books to CMI CustomText and UTF-8 files.
-- [**PaperScript**](https://github.com/mrfdev/paperscript) — Maintaining a dependency-free updater for Paper servers.
+- [1MoreBlock Plugin Docs](https://github.com/mrfdev/1MB-Plugins-Docs) brings player guides from individual projects together at [docs.1moreblock.com](https://docs.1moreblock.com/).
+- [Locator HUD](https://github.com/mrfdev/1MB-Locator-HUD) shows coordinates, direction, biome and crosshair targets in a configurable, client-only Fabric HUD.
+- [PaperScript](https://github.com/mrfdev/paperscript) uses Python to download and verify Paper updates while keeping your existing server JAR in place.
+- [BookExport](https://github.com/mrfdev/1MB-CMI-BookExport) lets authors submit Minecraft books for review before an administrator exports them as CMI CustomText or UTF-8 files. [Read the author guide](https://docs.1moreblock.com/player-guides/custom-server-plugins/bookexport/).
+- [LookupBot](https://github.com/mrfdev/CMIBot) searches documentation for CMI, Jobs and other Zrips plugins based on the Discord channel.
 
-## More Projects & Resources
+## Plugins and maintained forks
 
-The pinned cards below already feature **1MB**, **CMI**, **OMG**, and **MRF**, so this section highlights complementary work.
+Choose a project for its source and setup instructions. **Check the release notes for your server version** before downloading. The development branch may target a newer version. Back up your setup and test changes on a staging server first.
 
-> **Status:** **Active** — current mrfdev work · **Maintained fork** — customized upstream project · **Prototype** — experimental or test work · **Reference** — older material kept for reuse.
+| Project | What it does | Guides and downloads |
+| --- | --- | --- |
+| [ShopChest](https://github.com/mrfdev/ShopChest) | Turn storage containers into player shops. | [Player guide](https://docs.1moreblock.com/player-guides/custom-server-plugins/shopchest/) · [Releases](https://github.com/mrfdev/ShopChest/releases) |
+| [1MB-MapHide](https://github.com/mrfdev/1MB-MapHide) | Show or hide your player marker on BlueMap. | [Player guide](https://docs.1moreblock.com/player-guides/custom-server-plugins/maphide/) · [Releases](https://github.com/mrfdev/1MB-MapHide/releases) |
+| [Lootbox](https://github.com/mrfdev/1MB-LootChest) | Set up loot containers with random rewards and respawn timers. | [Player guide](https://docs.1moreblock.com/player-guides/custom-server-plugins/lootbox/) · [Releases](https://github.com/mrfdev/1MB-LootChest/releases) |
+| [Advanced Achievements](https://github.com/mrfdev/advanced-achievements) | Give players custom challenges and achievements. | [Player guide](https://docs.1moreblock.com/player-guides/other-server-features/advanced-achievements/) · [Releases](https://github.com/mrfdev/advanced-achievements/releases) |
+| [XRayHunter](https://github.com/mrfdev/XRayHunter) | Investigate past mining activity using CoreProtect records. | [Guide](https://docs.1moreblock.com/player-guides/custom-server-plugins/1mb-xrayhunter/) |
+| [XRayHeuristics](https://github.com/mrfdev/AntiXrayHeuristics) | Flag suspicious mining patterns for staff to review as they happen. | [Guide](https://docs.1moreblock.com/player-guides/custom-server-plugins/xrayheuristics/) |
+| [RedstoneDisabler](https://github.com/mrfdev/RedstoneDisabler) | Temporarily disable selected redstone components for testing. | [Configuration](https://github.com/mrfdev/RedstoneDisabler#configuration-yaml) |
 
-### Plugins & Server Tools
+## More resources
 
-| Repository | What It Does | Status |
-|------------|--------------|--------|
-| [**Lootbox**](https://github.com/mrfdev/1MB-LootChest) | Repeatable loot containers with randomized rewards and respawn timers | **Active** |
-| [**1MB-MapHide**](https://github.com/mrfdev/1MB-MapHide) | BlueMap add-on that lets players control their map-marker visibility | **Maintained fork** |
-| [**XRayHunter**](https://github.com/mrfdev/XRayHunter) | CoreProtect add-on for investigating suspicious mining patterns | **Maintained fork** |
-| [**ShopChest**](https://github.com/mrfdev/ShopChest) | Chest-shop plugin maintained for current 1MoreBlock Paper targets | **Maintained fork** |
-| [**advanced-achievements**](https://github.com/mrfdev/advanced-achievements) | Plugin adding unique and challenging achievements | **Maintained fork** |
-| [**AntiXrayHeuristics**](https://github.com/mrfdev/AntiXrayHeuristics) | Detection and management tools for suspicious mining behavior | **Maintained fork** |
-| [**RedstoneDisabler**](https://github.com/mrfdev/RedstoneDisabler) | Plugin for disabling redstone server-wide during performance testing | **Maintained fork** |
+- **Server economy** · [1MBEconomy](https://github.com/mrfdev/1MBEconomy) helps balance CMI sell values and ShopGUI+ buy prices.
+- **Moderation** · [1MB Translate Bot](https://github.com/mrfdev/1MBTranslateBot) translates Minecraft text locally for staff review in Discord.
+- **Jobs Reborn** · [Player guide](https://docs.1moreblock.com/player-guides/other-server-features/jobs/) and [reference material](https://github.com/mrfdev/Jobs).
+- **Around the web** · [OMG boards](https://omgboards.com/), [forum customizations](https://github.com/mrfdev/OMG) and [my blog project](https://github.com/mrfdev/MRF).
 
-### Server Resources & Community Tools
+Before reusing or sharing files, check the project’s license and credit the original authors.
 
-| Repository | What It Does | Status |
-|------------|--------------|--------|
-| [**1MBEconomy**](https://github.com/mrfdev/1MBEconomy) | Balancing workspace for CMI worth values and ShopGUI+ buy prices | **Active** |
-| [**1MBTranslateBot**](https://github.com/mrfdev/1MBTranslateBot) | Translates Minecraft moderation logs in Discord and flags messages for staff review | **Active** |
-| [**Jobs**](https://github.com/mrfdev/Jobs) | FAQs, resources, and help for the Jobs-Reborn plugin | **Reference** |
-
-> Browse the full collection on the [Repositories tab](https://github.com/orgs/mrfdev/repositories).
-
-## Need Help?
-
-### Security or privacy concerns
-
-[Send a private report](https://github.com/mrfdev/.github/security/advisories/new) for vulnerabilities, exposed credentials, or private player data. Include the project and file path. Leave sensitive details out of public issues, pull requests, and Discord. See [responsible disclosure](https://github.com/mrfdev/.github/blob/main/SECURITY.md).
-
-### Ordinary support
-
-Use the project's Issues tab for bugs, suggestions, and documentation fixes. For questions about the CMI configurations and add-ons shared here, use [CMI Issues](https://github.com/mrfdev/CMI/issues). If the project is archived or you're unsure where to post, see [Support](https://github.com/mrfdev/.github/blob/main/SUPPORT.md).
-
-- **Back up** your existing setup before making changes.
-- Copy only what you need, and **test it on a staging server** before deploying to production.
-- For plugin forks, read the upstream documentation first, then review the fork's README and changes.
-
-## Community
-
-- **Minecraft community:** [1MoreBlock server information](https://omgboards.com/forums/minecraft/), [player documentation](https://docs.1moreblock.com/), and [Discord](https://discord.gg/floris)
-- **Around the web:** [OMG boards](https://omgboards.com/) and [@mrfloris on GitHub](https://github.com/mrfloris)
-
-## About Me
-
-I’m [**@mrfloris**](https://github.com/mrfloris/), the person behind `mrfdev`.
-I work on Minecraft plugins, server configurations, client tools, documentation, bots, and utilities that help keep our Minecraft worlds useful, welcoming, and fun.
-
-## License & Usage
-
-Most repositories here are **free to use** under their stated license.
-Please credit where appropriate. Contributions, Issues, and PRs are welcome.
-
-Thanks for visiting, and happy coding (and crafting)!
-
-_Last updated: December 27, 2026._
+Happy coding (and crafting)!

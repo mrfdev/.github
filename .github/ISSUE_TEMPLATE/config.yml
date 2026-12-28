@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security or privacy concern privately
+    url: https://github.com/mrfdev/.github/security/advisories/new
+    about: Use this private form for vulnerabilities, exposed credentials or private data.
+  - name: Find the right support channel
+    url: https://github.com/mrfdev/.github/blob/main/SUPPORT.md
+    about: Find help for mrfdev projects, CMI configurations and plugin forks.
+  - name: 1MoreBlock player guides
+    url: https://docs.1moreblock.com/
+    about: Look up commands, server features and help getting started.
